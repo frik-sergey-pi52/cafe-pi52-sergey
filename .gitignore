@@ -1,0 +1,25 @@
+# C++: результаты компиляции
+*.o
+*.obj
+*.exe
+*.out
+app
+
+# Папки сборки C++ и C#
+build/
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+# Файлы среды разработки
+.vs/
+.vscode/
+.idea/
+*.user
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
